@@ -1,4 +1,5 @@
 module.exports = {
   testEnvironment: 'node',
-  setupFilesAfterEnv: ['./jest.setup.cjs']
+  setupFilesAfterEnv: ['./jest.setup.cjs'],
+  transform: {}
 };
