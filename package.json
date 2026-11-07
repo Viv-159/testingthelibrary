@@ -4,8 +4,9 @@
   "description": "",
   "main": "index.js",
   "type": "module",
+  
   "scripts": {
-    "test": "echo \"Error: no tests are implemented yet. ADD JEST HERE! THIS ONE FAILS THE TEST \" && exit 1"
+    "test": "jest" 
   },
   "author": "",
   "license": "MIT",
