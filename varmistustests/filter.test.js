@@ -1,4 +1,4 @@
-import filter from './filter'
+import filter from '../src/filter.js'
 
 test('returns even numbers', () => {
   const numbers = [1, 2, 3, 4, 5, 6]
