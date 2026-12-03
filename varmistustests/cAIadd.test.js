@@ -41,9 +41,7 @@ describe('add', () => {
     expect(add(undefined, undefined)).toBe(0)
   })
 
-  #test('coerces numeric strings if createMathOperation supports conversion', () => {
-    #expect(add('6', '4')).toBe(10)
-  #})
+
 
   test('handles null values', () => {
     expect(add(null, 5)).toBe(5)
