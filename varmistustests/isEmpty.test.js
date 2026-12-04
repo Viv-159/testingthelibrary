@@ -16,8 +16,8 @@ test('Call isEmpty with parameter [1,2,3] is false', () => {
   expect(isEmpty([1,2,3])).toBe(false);
 });
 
-test('Call isEmpty with parameter [] is false', () => {
-  expect(isEmpty(([])).toBe(false));
+test('Call isEmpty with parameter [] is true', () => {
+  expect(isEmpty([])).toBe(true);
 });
 
 test('Is null empty', () => {
