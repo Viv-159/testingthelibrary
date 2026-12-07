@@ -39,6 +39,7 @@ jobs:
         ls coverage || true
         
     - name: Upload coverage report artifact
+      if: always()
       uses: actions/upload-artifact@v4
       with:
         name: lcov-report
